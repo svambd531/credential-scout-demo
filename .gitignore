@@ -1,0 +1,5 @@
+.venv/
+.env.local
+__pycache__/
+exposure_report.json
+report_run*.json
